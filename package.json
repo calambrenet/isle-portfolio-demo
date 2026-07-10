@@ -1,0 +1,20 @@
+{
+  "name": "zelda-portfolio-demo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Personal freelance-developer portfolio as an explorable 3D island (BotW-inspired).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "fetch-assets": "node scripts/fetch-assets.mjs"
+  },
+  "dependencies": {
+    "nipplejs": "^0.10.2",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}

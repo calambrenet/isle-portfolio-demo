@@ -1,0 +1,158 @@
+{
+  "_comment": "Real CC0 low-poly models (Quaternius via Poly Pizza). Fill 'url' with the direct static.poly.pizza/<uuid>.glb link (right-click the Download button on the 'page' URL), OR set POLY_PIZZA_KEY and let the fetch script resolve by 'polyPizzaId'. Run: npm run fetch-assets",
+  "assets": [
+    {
+      "file": "hero.glb",
+      "name": "Character Animated",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/m/DgOCW9ZCRJ",
+      "polyPizzaId": "DgOCW9ZCRJ",
+      "url": ""
+    },
+    {
+      "file": "house1.glb",
+      "name": "House",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/m/vZ1CLbWmSx",
+      "polyPizzaId": "vZ1CLbWmSx",
+      "url": ""
+    },
+    {
+      "file": "house2.glb",
+      "name": "Storage House",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/m/d2ZQWcuhwR",
+      "polyPizzaId": "d2ZQWcuhwR",
+      "url": ""
+    },
+    {
+      "file": "house3.glb",
+      "name": "Fantasy House",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/m/BH2XHWUNmF",
+      "polyPizzaId": "BH2XHWUNmF",
+      "url": ""
+    },
+    {
+      "file": "tree1.glb",
+      "name": "Tree",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/m/aVOxaHRPWe",
+      "polyPizzaId": "aVOxaHRPWe",
+      "url": ""
+    },
+    {
+      "file": "tree2.glb",
+      "name": "Pine Tree",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/m/gX8WmgkeEm",
+      "polyPizzaId": "gX8WmgkeEm",
+      "url": ""
+    },
+    {
+      "file": "grass.glb",
+      "name": "Grass",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/m/GyDYqHAByU",
+      "polyPizzaId": "GyDYqHAByU",
+      "url": ""
+    },
+    {
+      "file": "flowers.glb",
+      "name": "Flowers",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/m/NBUxHir6FJ",
+      "polyPizzaId": "NBUxHir6FJ",
+      "url": ""
+    },
+    {
+      "file": "bush.glb",
+      "name": "Bush (Stylized Nature MegaKit)",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/bundle/Stylized-Nature-MegaKit-T34GZFA0fm",
+      "polyPizzaId": "",
+      "url": ""
+    },
+    {
+      "file": "rock.glb",
+      "name": "Rock (Stylized Nature MegaKit)",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/bundle/Stylized-Nature-MegaKit-T34GZFA0fm",
+      "polyPizzaId": "",
+      "url": ""
+    },
+    {
+      "file": "mushroom.glb",
+      "name": "Mushroom (Stylized Nature MegaKit)",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/bundle/Stylized-Nature-MegaKit-T34GZFA0fm",
+      "polyPizzaId": "",
+      "url": ""
+    },
+    {
+      "file": "npc1.glb",
+      "name": "Animated Woman",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/m/9kF7eTDbhO",
+      "polyPizzaId": "9kF7eTDbhO",
+      "url": ""
+    },
+    {
+      "file": "npc2.glb",
+      "name": "Adventurer",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/m/5EGWBMpuXq",
+      "polyPizzaId": "5EGWBMpuXq",
+      "url": ""
+    },
+    {
+      "file": "npc3.glb",
+      "name": "Animated Human",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/m/c3Ibh9I3udk",
+      "polyPizzaId": "c3Ibh9I3udk",
+      "url": ""
+    },
+    {
+      "file": "npc4.glb",
+      "name": "Animated Platformer Character",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/m/kKtL4zvS3n",
+      "polyPizzaId": "kKtL4zvS3n",
+      "url": ""
+    },
+    {
+      "file": "npc5.glb",
+      "name": "Skeleton",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/m/yq5ATpujSt",
+      "polyPizzaId": "yq5ATpujSt",
+      "url": ""
+    },
+    {
+      "file": "skeleton.glb",
+      "name": "Skeleton (enemy)",
+      "author": "Quaternius",
+      "license": "CC0",
+      "page": "https://poly.pizza/u/Quaternius",
+      "polyPizzaId": "",
+      "url": ""
+    }
+  ]
+}

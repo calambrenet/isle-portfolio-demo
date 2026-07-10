@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Fetched on demand via `npm run fetch-assets` (CREDITS.md is kept tracked).
+public/assets/*.glb
