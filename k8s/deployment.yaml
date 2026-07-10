@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: isle-portfolio-demo:1.0
+          image: isle-portfolio-demo:1.1
           # Image is imported into k3s' containerd, not pulled from a registry.
           imagePullPolicy: Never
           ports:
