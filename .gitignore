@@ -3,5 +3,9 @@ dist/
 .DS_Store
 *.log
 
+# Docker image export artifacts (built locally, copied to the server)
+*.tar
+*.tar.gz
+
 # Fetched on demand via `npm run fetch-assets` (CREDITS.md is kept tracked).
 public/assets/*.glb
