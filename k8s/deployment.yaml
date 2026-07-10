@@ -1,18 +1,19 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: isle-portfolio
+  name: isle
+  namespace: jluiscastro
   labels:
-    app: isle-portfolio
+    app: isle
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: isle-portfolio
+      app: isle
   template:
     metadata:
       labels:
-        app: isle-portfolio
+        app: isle
     spec:
       containers:
         - name: web
@@ -44,16 +45,40 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: isle-portfolio
+  name: isle
+  namespace: jluiscastro
   labels:
-    app: isle-portfolio
+    app: isle
 spec:
-  type: NodePort
+  type: ClusterIP
   selector:
-    app: isle-portfolio
+    app: isle
   ports:
     - name: http
       port: 80
       targetPort: 80
-      # Reachable at http://<node-ip>:30080
-      nodePort: 30080
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: isle
+  namespace: jluiscastro
+  annotations:
+    cert-manager.io/cluster-issuer: letsencrypt-prod
+spec:
+  ingressClassName: traefik
+  rules:
+    - host: isle.jluiscastro.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: isle
+                port:
+                  number: 80
+  tls:
+    - hosts:
+        - isle.jluiscastro.com
+      secretName: isle-jluiscastro-tls
